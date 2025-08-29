@@ -1,0 +1,20 @@
+@import "tailwindcss";
+<div class="  bg-red-400">
+            <div class="logo w-[50px] h-[50px]">
+                <div>
+                    <img class="logo w-[50px] h-[50px]" src="./logo.png" alt="">
+                </div>
+                <div>
+                    <h2>Emergency Service</h2>
+                </div>
+            </div>
+        </div>
+        <div class=" w-[30px] h-[30px]  ">
+            <img  src="./heart.png" alt="">
+        </div>
+        <div class=" w-[30px] h-[30px]">
+            <img  class="logo" src="./coin.png" alt="">
+        </div>
+        <div class="bg-red-400">
+            <button>Copy</button>
+        </div>
